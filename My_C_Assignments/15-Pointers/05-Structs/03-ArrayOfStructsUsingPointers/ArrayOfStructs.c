@@ -123,7 +123,8 @@ void MyGetString(char str[], int str_size)
         ch = getch();
         str[i] = ch;
         printf("%c", str[i]);
-        i++;
+        printf("Test\n");
+        i++; // 4
     }
     while((ch != '\r') && (i < str_size));
 
@@ -134,5 +135,6 @@ void MyGetString(char str[], int str_size)
     else
     {
         str[i] = '\0'; // He check karaychay
+        printf("i: %d\n",i);
     }
 }

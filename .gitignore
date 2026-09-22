@@ -1,0 +1,8 @@
+# Executable files
+*.exe
+
+# Object files
+*.obj
+
+# Resource files
+*.res
