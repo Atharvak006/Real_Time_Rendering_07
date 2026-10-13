@@ -378,7 +378,7 @@ void resize(int Width, int Height)
 
 	glViewport(0, 0, (GLsizei)Width, (GLsizei)Height);
     
-    gluPerspective(45.0f,(GLfloat)Width / (GLfloat)Height, 0.1f, 100.0f);
+    //gluPerspective(45.0f,(GLfloat)Width / (GLfloat)Height, 0.1f, 100.0f);
 
 }
 
@@ -415,7 +415,7 @@ void render(void)
 
     // Right side
 
-    GLfloat x = 0.0355;
+    GLfloat x = 1.0f/21.0f;
     for(int i = 1; i <= 20; i++)
     {
         if(i % 5 == 0)
@@ -436,10 +436,10 @@ void render(void)
 
         glEnd();
 
-        x = x + 0.0355;
+        x = x + 1.0f/21.0f;
     }
 
-    x = -0.0355;
+    x = -1.0f/21.0f;
     for(int i = 1; i <= 20; i++)
     {
         if(i % 5 == 0)
@@ -460,7 +460,7 @@ void render(void)
 
         glEnd();
 
-        x = x - 0.0355;
+        x = x -1.0f/21.0f;
     }
 
     // y axis
@@ -479,7 +479,7 @@ void render(void)
     */
 
     // +ve y axis mhanje upper half
-    GLfloat y = 0.02;
+    GLfloat y = 1.0f/21.0f;
 
     for(int i = 1; i <= 20; i++)
     {
@@ -497,12 +497,12 @@ void render(void)
         glVertex3f(-1.0f,y,0.0f);
         glVertex3f(1.0f,y,0.0f);
         
-        y = y + 0.02;
+        y = y + 1.0f/21.0f;
         glEnd();
     }
 
     // -ve y axis mhanje lower half
-    y = -0.02;
+    y = -1.0f/21.0f;
     for(int i = 1; i <= 20; i++)
     {
         if(i % 5 == 0)
@@ -519,7 +519,7 @@ void render(void)
         glVertex3f(-1.0f,y,0.0f);
         glVertex3f(1.0f,y,0.0f);
         
-        y = y - 0.02;
+        y = y - 1.0f/21.0f;
         glEnd();
     }
 
@@ -529,23 +529,15 @@ void render(void)
     // Yellow color
 	glColor3f(1.0f, 1.0f, 0.0f); 
 
-	// glVertex3f(-0.355f, 0.2f, 0.0f);
+    glVertex3f(0.23809524f,0.23809524f,0.0f);
 
-	// glVertex3f(-0.355f, -0.2f, 0.0f);
+    glVertex3f(-0.23809524f,0.23809524f,0.0f);
 
-	// glVertex3f(0.355f, -0.2f, 0.0f);
+    glVertex3f(-0.23809524f,-0.23809524f,0.0f);
 
-    // glVertex3f(0.0355,0.2f,0.0f);
+    glVertex3f(0.23809524f,-0.23809524f,0.0f);
 
-    glVertex3f(0.355f,0.2f,0.0f);
-
-    glVertex3f(-0.355f,0.2f,0.0f);
-
-    glVertex3f(-0.355f,-0.2f,0.0f);
-
-    glVertex3f(0.355f,-0.2f,0.0f);
-
-    glVertex3f(0.355f,0.2f,0.0f);
+    glVertex3f(0.23809524f,0.23809524f,0.0f);
 
 	glEnd();
 
