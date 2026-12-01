@@ -1,0 +1,7 @@
+#include "OGL.h"
+
+MYICON ICON Cap.ico
+
+IDBITMAP_SMILEY BITMAP Smiley.bmp
+
+
