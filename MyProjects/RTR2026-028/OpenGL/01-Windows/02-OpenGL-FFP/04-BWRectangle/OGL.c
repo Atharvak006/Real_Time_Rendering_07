@@ -363,29 +363,7 @@ void resize(int Width, int Height)
 	glLoadIdentity();
 
 	glViewport(0, 0, (GLsizei)Width, (GLsizei)Height);
-    
-    // Here FOV(Field of view) is considered
-    /*
-        ie : FOVx and FOVy
-        for x and y axis
 
-        Calculation:
-            H = tan((FOVy/2) / 180 * pi ) * near;
-            W = H * ratio;
-
-            glFrustum(-W,W,-H,H,near,far);
-
-        But this calculation is hard to implement
-        therefore Graphic Library of Utilities(GLU) is used.
-        and in GLU there is an function called gluPerspective() which is used. 
-    */
-
-    // Perspective Projection.
-
-    /*
-        opengl follow right hand rule for z axis positive and negative and it 
-        counts vertices anti-clock wise
-    */
     gluPerspective(45.0f,(GLfloat)Width / (GLfloat)Height, 0.1f, 100.0f);
 
 }
@@ -415,6 +393,7 @@ void render(void)
     // Do double buffering
     SwapBuffers(ghdc);
 }
+
 
 void update(void)
 {
