@@ -18,6 +18,9 @@
 // This includes declaration of functions and not their defination.
 #include "OGL.h"
 
+#include<MMSystem.h>
+#pragma comment(lib,"winmm.lib")
+
 // Link With OpenGl library
 
 #pragma comment(lib,"opengl32.lib")
@@ -269,6 +272,8 @@ int WINAPI WinMain(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpszCmdLi
 
                 //update
                 update();
+
+                
             }
         }        
     }
@@ -406,6 +411,9 @@ int initialize(void)
     PIXELFORMATDESCRIPTOR pfd;
     int iPixelFormatIndex;
 
+    // PlaySound
+
+    PlaySound(TEXT("Song.wav"),NULL,SND_FILENAME | SND_ASYNC | SND_NOSTOP);
     // In win32 similar to memset there is another function as:
     //    ZeroMemory(void *, size_t);
 
