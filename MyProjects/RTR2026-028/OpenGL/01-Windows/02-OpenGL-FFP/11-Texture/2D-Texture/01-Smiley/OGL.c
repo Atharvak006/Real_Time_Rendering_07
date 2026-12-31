@@ -499,7 +499,7 @@ void render(void)
     glLoadIdentity();
 
     glBindTexture(GL_TEXTURE_2D, texture_Smiley);
-
+    glTranslatef(0,0,-6);
     if(iDigitPressed == 1)
     {
         // left bottom quadrant
@@ -618,20 +618,7 @@ void render(void)
 
 void update(void)
 {
-    //code
-    anglePyramid = anglePyramid + 0.05f;
-
-    if(anglePyramid >= 360.0f)
-    {
-        anglePyramid = 0.0f;
-    }
-
-    angleCube = angleCube + 0.05f;
-
-    if(angleCube >= 360.0f)
-    {
-        angleCube = 0.0f;
-    }
+   
 }
 
 void Uninitialize(void)

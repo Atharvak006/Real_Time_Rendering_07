@@ -435,11 +435,6 @@ void cleanup(void)
     }
 }
 
-/*  
-    Commands: Windows
-    1) Compilation: -> cl /c VecAdd.cpp /I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\include"
-    2) Linking: -> link VecAdd.obj /LIBPATH:"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\lib\x64" OpenCL.lib /OUT:VecAdd.exe
-
-    mac:
-    command : clang VecAdd.cpp -I/opt/homebrew/opt/opencl-headers/include -framework OpenCL -o VecAdd
+/*
+    command : clang++ VecAdd.cpp -I/opt/homebrew/opt/opencl-headers/include -framework OpenCL -o VecAdd
 */

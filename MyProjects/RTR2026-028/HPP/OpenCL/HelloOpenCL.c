@@ -337,10 +337,5 @@ void cleanup(void)
 }
 
 /*
-    Commands: Windows
-    1) Compilation: -> cl /c HelloOpenCL.c /I"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\include"
-    2) Linking: -> link HelloOpenCL.obj /LIBPATH:"C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v13.4\lib\x64" OpenCL.lib /OUT:HelloOpenCL.exe
-
-    Command Mac:
-    clang HelloOpenCL.c -I/opt/homebrew/opt/opencl-headers/include -framework OpenCL -o HelloOpenCL
+    command : clang HelloOpenCL.c -I/opt/homebrew/opt/opencl-headers/include -framework OpenCL -o HelloOpenCL
 */
